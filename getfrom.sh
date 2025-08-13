@@ -1,6 +1,6 @@
 #!/bin/bash                                                                                                                                                                                     
 CURL='/usr/bin/curl'
-GETDATAREST="https://abcd.efy.com/pushdata"
+GETDATAREST="https://abcd.efy.com/getdata"
 PUSHDATAREST="https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer"
 CURLARGS="-f -s -S -k"
 
